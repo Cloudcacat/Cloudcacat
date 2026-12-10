@@ -1,4 +1,4 @@
-# Hi, I'm Nattida 👋
+# Hi, I'm Nattida !!
 
 ### Computer Engineering Student | Aspiring Technology Professional
 
@@ -18,7 +18,7 @@ I enjoy learning new technologies, developing projects, and continuously improvi
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 **Programming Languages**
 - C / Embedded C
@@ -39,7 +39,7 @@ I enjoy learning new technologies, developing projects, and continuously improvi
 
 ---
 
-## 📚 Currently Learning
+## Currently Learning
 
 - Cloud Computing & AWS & Google Cloud
 - Cloud Operations and DevOps
@@ -48,7 +48,7 @@ I enjoy learning new technologies, developing projects, and continuously improvi
 
 ---
 
-## 🤝 Connect With Me
+## Connect With Me
 
 - **LinkedIn:** Nattida Nontaboot
 - **Email:** nxtdstudy@gmail.com
